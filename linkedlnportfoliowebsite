@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshit Srivastava | Software Engineer Portfolio</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; margin: 0; color: var(--dark); background: var(--light); }
+        header { background: var(--dark); color: white; padding: 2rem 0; text-align: center; }
+        nav { display: flex; justify-content: center; gap: 20px; background: #334155; padding: 10px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        section { margin-bottom: 40px; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { border-bottom: 2px solid var(--primary); display: inline-block; margin-bottom: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); }
+        .skills-tag { display: inline-block; background: #dbeafe; color: var(--primary); padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; margin: 5px; font-weight: bold; }
+        footer { text-align: center; padding: 20px; background: var(--dark); color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HARSHIT SRIVASTAVA</h1>
+    <p>Computer Science Graduate | Software Engineer [cite: 4, 6]</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <section id="about">
+        <h2>Professional Summary</h2>
+        <p>Motivated Computer Science graduate with strong knowledge of Java, Spring Boot, SQL, and Data Structures[cite: 4]. Experienced in developing REST APIs, backend systems, and database-driven applications[cite: 5]. Passionate about writing clean, efficient code and solving real-world problems[cite: 5].</p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div>
+            <strong>Languages:</strong> 
+            <span class="skills-tag">Java</span> <span class="skills-tag">SQL</span> <span class="skills-tag">JavaScript</span> [cite: 8]
+        </div>
+        <div>
+            <strong>Backend:</strong> 
+            <span class="skills-tag">Spring Boot</span> <span class="skills-tag">REST APIs</span> <span class="skills-tag">MySQL</span> [cite: 10, 12]
+        </div>
+        <div>
+            <strong>Tools:</strong> 
+            <span class="skills-tag">Git</span> <span class="skills-tag">GitHub</span> <span class="skills-tag">Maven</span> <span class="skills-tag">IntelliJ IDEA</span> [cite: 13]
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Banking Application</h3>
+                <p>Built using Spring Boot and MySQL[cite: 15]. Developed RESTful APIs for account creation, transactions, and balance management[cite: 16].</p>
+            </div>
+            <div class="card">
+                <h3>Real-Time Chat Application</h3>
+                <p>Built a client-server chat system using Java and Socket Programming[cite: 17]. Utilized multithreading for concurrent communication[cite: 18].</p>
+            </div>
+            <div class="card">
+                <h3>Personality Prediction System</h3>
+                <p>Analyzed employee data using Random Forest Regression and logic-based rule systems[cite: 19, 21].</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p>📍 Prayagraz, Uttar Pradesh, India </p>
+        <p>📧 <a href="mailto:harshaksranjana993@gmail.com">harshaksranjana993@gmail.com</a> </p>
+        <p>📞 7830859241 | WhatsApp: 9198335005 </p>
+        <p>🔗 <a href="https://www.linkedin.com/in/harshit-srivastava-96141a132">LinkedIn Profile</a> </p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Harshit Srivastava | B.Tech CSE (UPES) [cite: 26, 27]</p>
+</footer>
+
+</body>
+</html>
